@@ -7,3 +7,10 @@ console.log(a+b);
 //luy thua
 const z = 2**3;
 console.log("z = " + z)
+
+
+// == and ===
+const r = 5;
+const y = '5';
+console.log(r == y);
+console.log(r === y);
