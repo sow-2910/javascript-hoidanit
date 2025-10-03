@@ -1,0 +1,9 @@
+console.log("video20");
+
+const a = 5;
+const b = 10, c =15;
+console.log(a+b);
+
+//luy thua
+const z = 2**3;
+console.log("z = " + z)
